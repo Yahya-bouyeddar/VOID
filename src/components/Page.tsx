@@ -12,8 +12,9 @@ import { Footer } from "./sections/Footer";
 
 export default function Page() {
   return (
-    <div className="w-[1440px] relative bg-white mx-auto">
-      <div className="flex flex-col justify-start items-start w-[1440px] absolute left-0 top-[72px]">
+    <div className="w-full max-w-[1440px] relative bg-white mx-auto overflow-x-hidden">
+      <Header />
+      <div className="flex flex-col items-stretch w-full pt-[72px]">
         <HeroSection />
         <TerrainDeJeuSection />
         <ParcoursClientSection />
@@ -25,7 +26,6 @@ export default function Page() {
         <CTASection />
         <Footer />
       </div>
-      <Header />
     </div>
   );
 }

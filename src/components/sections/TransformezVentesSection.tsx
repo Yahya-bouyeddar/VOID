@@ -17,17 +17,17 @@ export function TransformezVentesSection() {
     },
   ];
   return (
-    <div className="flex flex-col justify-start items-start self-stretch px-4 sm:px-8 lg:px-24 py-12 sm:py-20" style={{ background: 'linear-gradient(to right, #16A34A, #0B6B3A)' }}>
+    <div className="flex flex-col justify-start items-start w-full px-4 sm:px-8 lg:px-24 py-12 sm:py-20" style={{ background: 'linear-gradient(to right, #16A34A, #0B6B3A)' }}>
       <div className="flex flex-col justify-start items-center self-stretch gap-6">
-        <p className="self-stretch max-w-[1248px] mx-auto text-4xl font-bold text-center text-white">
+        <p className="self-stretch max-w-[1248px] mx-auto text-2xl md:text-3xl lg:text-4xl font-bold text-center text-white">
           Transformez vos ventes en expérience mémorable
         </p>
         <p className="text-lg text-center text-white/90 max-w-[768px]">
           YouCanWin offre à vos clients plus qu'un produit : une expérience interactive complète autour du football
         </p>
-        <div className="flex flex-wrap justify-center items-stretch self-stretch gap-6 pt-6">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-6">
           {cards.map((card) => (
-            <div key={card.title} className="flex flex-col items-center gap-4 p-8 rounded bg-white/10 backdrop-blur min-w-[280px] max-w-[400px] flex-1">
+            <div key={card.title} className="flex flex-col items-center gap-4 p-8 rounded-lg bg-white/10 backdrop-blur w-full">
               <div className="flex justify-center items-center w-16 h-16 rounded bg-white/20 shrink-0">
                 <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-8 h-8" preserveAspectRatio="none">
                   <path d={card.path} stroke="white" strokeWidth="2.66667" strokeLinecap="round" strokeLinejoin="round" />

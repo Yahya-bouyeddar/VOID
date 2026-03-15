@@ -14,19 +14,19 @@ const MailIcon = () => (
 
 export function CTASection() {
   return (
-    <div className="flex flex-col justify-start items-start self-stretch px-20 bg-gradient-to-r from-red-600 to-[#b01219]">
-      <div className="flex flex-col justify-start items-start self-stretch gap-4 px-4 py-20">
+    <div className="flex flex-col justify-start items-start w-full px-6 md:px-12 lg:px-20 bg-gradient-to-r from-red-600 to-[#b01219]">
+      <div className="flex flex-col justify-start items-start self-stretch gap-4 px-4 py-12 md:py-20">
         <div className="flex flex-col justify-start items-center self-stretch relative">
-          <p className="self-stretch w-[1248px] text-4xl font-bold text-center text-white">
+          <p className="self-stretch text-2xl md:text-3xl lg:text-4xl font-bold text-center text-white">
             Prêt à transformer votre marketing ?
           </p>
         </div>
         <div className="flex flex-col justify-start items-center self-stretch relative">
-          <p className="self-stretch w-[1248px] text-lg text-center text-red-50">
+          <p className="self-stretch text-lg text-center text-red-50">
             Rejoignez les marques qui engagent leurs fans avec YouCanWin
           </p>
         </div>
-        <div className="flex justify-center items-start self-stretch gap-4 pt-4">
+        <div className="flex flex-col sm:flex-row justify-center items-center sm:items-start self-stretch gap-4 pt-4">
           <Button variant="cta-white" size="lg" icon={<CalendarIcon />} iconPosition="left" className="h-[60px]">
             Planifier une démo gratuite
           </Button>

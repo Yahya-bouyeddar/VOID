@@ -40,22 +40,22 @@ const steps = [
 
 export function ParcoursClientSection() {
   return (
-    <div className="flex flex-col justify-start items-start self-stretch px-4 sm:px-8 lg:px-20 bg-white">
+    <div className="flex flex-col justify-start items-start w-full px-4 sm:px-8 lg:px-20 bg-white">
       <div className="flex flex-col justify-start items-start self-stretch gap-16 py-12 sm:py-20">
         <div className="flex flex-col justify-start items-start self-stretch gap-4">
-          <p className="self-stretch max-w-[1248px] mx-auto text-4xl font-bold text-center text-slate-900">
+          <p className="self-stretch max-w-[1248px] mx-auto text-2xl md:text-3xl lg:text-4xl font-bold text-center text-slate-900">
             Un parcours client simple et engageant
           </p>
           <p className="self-stretch max-w-[1248px] mx-auto text-lg text-center text-slate-600">
             De l'achat du produit à la récompense, en 5 étapes
           </p>
         </div>
-        <div className="flex flex-wrap justify-center items-start self-stretch gap-8">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
           {steps.map((step) => (
-            <div key={step.num} className="flex flex-col items-center gap-3 min-w-[200px] max-w-[224px] flex-1">
+            <div key={step.num} className="flex flex-col items-center gap-3 w-full">
               <div className="flex items-start justify-center gap-2 w-full">
                 <div
-                  className={`flex justify-center items-center w-16 h-16 overflow-hidden p-0.5 rounded bg-white border-2 shrink-0 ${step.green ? 'border-[#16A34A]/30' : 'border-red-200'}`}
+                  className={`flex justify-center items-center w-16 h-16 overflow-hidden p-0.5 rounded-lg bg-white border-2 shrink-0 ${step.green ? 'border-[#16A34A]/30' : 'border-red-200'}`}
                   style={{ boxShadow: stepShadow }}
                 >
                   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-6 h-6" preserveAspectRatio="none">

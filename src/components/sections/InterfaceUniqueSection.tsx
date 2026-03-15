@@ -19,7 +19,7 @@ const cards = [
 
 export function InterfaceUniqueSection() {
   return (
-    <div className="flex flex-col justify-start items-start self-stretch px-4 sm:px-8 lg:px-20 bg-gradient-to-b from-white to-neutral-100 border border-black/10">
+    <div className="flex flex-col justify-start items-start w-full px-4 sm:px-8 lg:px-20 bg-gradient-to-b from-white to-neutral-100 border border-black/10">
       <div className="flex flex-col justify-start items-start self-stretch gap-12 py-12 sm:py-20">
         <div className="flex flex-col justify-start items-center self-stretch gap-4">
           <div className="flex justify-start items-center gap-2 px-4 py-1.5 rounded-full bg-[#16A34A]/10">
@@ -29,7 +29,7 @@ export function InterfaceUniqueSection() {
             </svg>
             <p className="text-sm font-medium text-center text-[#16A34A]">Backoffice tout-en-un</p>
           </div>
-          <p className="self-stretch max-w-[1248px] mx-auto text-4xl font-bold text-center text-slate-900">
+          <p className="self-stretch max-w-[1248px] mx-auto text-2xl md:text-3xl lg:text-4xl font-bold text-center text-slate-900">
             Gérez tout depuis une interface unique
           </p>
           <p className="text-lg text-center text-slate-600 max-w-[672px]">
@@ -38,8 +38,8 @@ export function InterfaceUniqueSection() {
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 w-full max-w-[1248px] mx-auto">
           {cards.map((card) => (
-            <div key={card.title} className="flex flex-col gap-2 p-5 rounded bg-white border border-slate-200">
-              <div className="flex justify-center items-center w-12 py-3 rounded bg-[#16A34A]/10 shrink-0">
+            <div key={card.title} className="flex flex-col gap-2 p-5 rounded-lg bg-white border border-slate-200">
+              <div className="flex justify-center items-center w-12 py-3 rounded-lg bg-[#16A34A]/10 shrink-0">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-6 h-6" preserveAspectRatio="none">
                   <path d={card.path} stroke="#16A34A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>

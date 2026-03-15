@@ -12,7 +12,7 @@ export function PricingSection() {
   return (
     <>
       {/* Features row */}
-      <div className="flex flex-col justify-start items-start self-stretch px-4 sm:px-8 lg:px-24 pt-8 sm:pt-[49px] pb-12 bg-white border-t border-r-0 border-b-0 border-l-0 border-gray-200">
+      <div className="flex flex-col justify-start items-start w-full px-4 sm:px-8 lg:px-24 pt-8 sm:pt-[49px] pb-12 bg-white border-t border-r-0 border-b-0 border-l-0 border-gray-200">
         <div className="flex flex-wrap justify-center items-start self-stretch gap-6">
           {features.map((f) => (
             <div key={f.title} className="flex flex-col items-center gap-3 min-w-[180px] max-w-[240px] flex-1">
@@ -29,23 +29,23 @@ export function PricingSection() {
       </div>
 
       {/* Pricing cards */}
-      <div className="flex flex-col justify-start items-start self-stretch px-20 bg-gradient-to-b from-white to-slate-50">
-        <div className="flex flex-col justify-start items-start self-stretch gap-12 px-4 py-20">
+      <div className="flex flex-col justify-start items-start w-full px-6 md:px-12 lg:px-20 bg-gradient-to-b from-white to-slate-50">
+        <div className="flex flex-col justify-start items-start self-stretch gap-12 px-4 py-12 md:py-20">
           <div className="flex flex-col justify-start items-start self-stretch gap-4">
             <div className="flex flex-col justify-start items-center self-stretch relative">
-              <p className="self-stretch w-[1248px] text-4xl font-bold text-center text-slate-900">
+              <p className="self-stretch text-2xl md:text-3xl lg:text-4xl font-bold text-center text-slate-900">
                 Des formules adaptées à votre échelle
               </p>
             </div>
             <div className="flex flex-col justify-start items-center self-stretch relative">
-              <p className="self-stretch w-[1248px] text-lg text-center text-slate-600">
+              <p className="self-stretch text-lg text-center text-slate-600">
                 Choisissez la solution qui correspond à vos besoins et votre ambition
               </p>
             </div>
           </div>
-          <div className="flex flex-wrap justify-center items-start self-stretch gap-8">
+          <div className="flex flex-wrap justify-center items-stretch self-stretch gap-8 pt-4">
             {/* Starter card */}
-            <div className="flex flex-col justify-start items-start self-stretch min-w-[280px] max-w-[394.66px] flex-1 gap-4 p-[33px] rounded bg-white border border-slate-200">
+            <div className="flex flex-col justify-start items-start min-w-[280px] max-w-[394.66px] flex-1 gap-4 p-[33px] rounded-lg bg-white border border-slate-200">
               <div className="flex justify-center items-center w-12 relative py-3 rounded bg-[#16A34A]/10">
                 <svg
                   width="24"
@@ -67,24 +67,24 @@ export function PricingSection() {
               </div>
               <div className="flex flex-col justify-start items-start self-stretch">
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.66px] text-xl font-semibold text-left text-slate-900">
+                  <p className="self-stretch text-xl font-semibold text-left text-slate-900">
                     Starter
                   </p>
                 </div>
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.66px] text-sm font-medium text-left text-[#16A34A]">
+                  <p className="self-stretch text-sm font-medium text-left text-[#16A34A]">
                     Campagne locale
                   </p>
                 </div>
               </div>
               <div className="flex flex-col justify-start items-start self-stretch relative pb-2">
-                <p className="self-stretch w-[328.66px] text-base text-left text-slate-600">
+                <p className="self-stretch text-base text-left text-slate-600">
                   Idéal pour tester sur un marché
                 </p>
               </div>
               <div className="flex flex-col justify-start items-start self-stretch py-[17px] border border-slate-100">
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.66px] text-sm text-left text-slate-500">
+                  <p className="self-stretch text-sm text-left text-slate-500">
                     Tarification sur mesure selon vos volumes
                   </p>
                 </div>
@@ -122,21 +122,23 @@ export function PricingSection() {
                   </div>
                 ))}
               </div>
-              <Button variant="outline" className="self-stretch px-[17px] py-[11px]">
+              <Button variant="outline" className="self-stretch px-[17px] py-[11px] mt-auto">
                 Demander un devis
               </Button>
             </div>
 
             {/* Scale card with POPULAIRE badge */}
-            <div className="flex flex-col items-center gap-2 flex-1 min-w-[280px] max-w-[394.67px]">
-              <div
-                className="flex flex-col justify-start items-center overflow-hidden px-4 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-[#b01219]"
-                style={{ boxShadow: "0px 10px 15px -3px rgba(0,0,0,0.1), 0px 4px 6px -4px rgba(0,0,0,0.1)" }}
-              >
-                <p className="text-sm font-semibold text-left text-white">POPULAIRE</p>
+            <div className="relative flex-1 min-w-[280px] max-w-[394.67px] self-stretch">
+              <div className="absolute -top-4 left-1/2 -translate-x-1/2 z-10">
+                <div
+                  className="flex justify-center items-center px-4 py-1.5 rounded-full bg-gradient-to-r from-red-600 to-[#b01219]"
+                  style={{ boxShadow: "0px 10px 15px -3px rgba(0,0,0,0.1), 0px 4px 6px -4px rgba(0,0,0,0.1)" }}
+                >
+                  <p className="text-sm font-semibold text-white whitespace-nowrap">POPULAIRE</p>
+                </div>
               </div>
               <div
-                className="flex flex-col justify-start items-start self-stretch w-full overflow-hidden gap-4 p-[33px] rounded bg-white border border-red-200"
+                className="flex flex-col justify-start items-start w-full h-full overflow-hidden gap-4 p-[33px] rounded-lg bg-white border border-red-200"
                 style={{ boxShadow: "0px 20px 25px -5px rgba(0,0,0,0.1), 0px 8px 10px -6px rgba(0,0,0,0.1)" }}
               >
               <div className="flex justify-center items-center w-12 relative py-3 rounded">
@@ -160,24 +162,24 @@ export function PricingSection() {
               </div>
               <div className="flex flex-col justify-start items-start self-stretch">
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.67px] text-xl font-semibold text-left text-slate-900">
+                  <p className="self-stretch text-xl font-semibold text-left text-slate-900">
                     Scale
                   </p>
                 </div>
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.67px] text-sm font-medium text-left text-[#16A34A]">
+                  <p className="self-stretch text-sm font-medium text-left text-[#16A34A]">
                     Expansion nationale
                   </p>
                 </div>
               </div>
               <div className="flex flex-col justify-start items-start self-stretch relative pb-2">
-                <p className="self-stretch w-[328.67px] text-base text-left text-slate-600">
+                <p className="self-stretch text-base text-left text-slate-600">
                   Pour des campagnes d&#39;envergure
                 </p>
               </div>
               <div className="flex flex-col justify-start items-start self-stretch py-[17px] border border-slate-100">
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.67px] text-sm text-left text-slate-500">
+                  <p className="self-stretch text-sm text-left text-slate-500">
                     Tarification sur mesure selon vos volumes
                   </p>
                 </div>
@@ -216,14 +218,14 @@ export function PricingSection() {
                   </div>
                 ))}
               </div>
-              <Button variant="danger" className="self-stretch">
+              <Button variant="danger" className="self-stretch mt-auto">
                 Planifier une démo
               </Button>
               </div>
             </div>
 
             {/* Enterprise card */}
-            <div className="flex flex-col justify-start items-start self-stretch min-w-[280px] max-w-[394.66px] flex-1 gap-4 p-[33px] rounded bg-white border border-slate-200">
+            <div className="flex flex-col justify-start items-start min-w-[280px] max-w-[394.66px] flex-1 gap-4 p-[33px] rounded-lg bg-white border border-slate-200">
               <div className="flex justify-center items-center w-12 relative py-3 rounded bg-[#16A34A]/10">
                 <svg
                   width="24"
@@ -245,24 +247,24 @@ export function PricingSection() {
               </div>
               <div className="flex flex-col justify-start items-start self-stretch">
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.66px] text-xl font-semibold text-left text-slate-900">
+                  <p className="self-stretch text-xl font-semibold text-left text-slate-900">
                     Enterprise
                   </p>
                 </div>
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.66px] text-sm font-medium text-left text-[#16A34A]">
+                  <p className="self-stretch text-sm font-medium text-left text-[#16A34A]">
                     Solution globale
                   </p>
                 </div>
               </div>
               <div className="flex flex-col justify-start items-start self-stretch relative pb-2">
-                <p className="self-stretch w-[328.66px] text-base text-left text-slate-600">
+                <p className="self-stretch text-base text-left text-slate-600">
                   Pour les groupes internationaux
                 </p>
               </div>
               <div className="flex flex-col justify-start items-start self-stretch py-[17px] border border-slate-100">
                 <div className="flex flex-col justify-start items-start self-stretch relative">
-                  <p className="self-stretch w-[328.66px] text-sm text-left text-slate-500">
+                  <p className="self-stretch text-sm text-left text-slate-500">
                     Tarification sur mesure selon vos volumes
                   </p>
                 </div>
@@ -302,7 +304,7 @@ export function PricingSection() {
                   </div>
                 ))}
               </div>
-              <Button variant="outline" className="self-stretch px-[17px] py-[11px]">
+              <Button variant="outline" className="self-stretch px-[17px] py-[11px] mt-auto">
                 Contactez-nous
               </Button>
             </div>

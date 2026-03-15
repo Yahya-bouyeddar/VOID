@@ -28,7 +28,7 @@ const variantStyles: Record<
 > = {
   primary: {
     base:
-      "flex justify-start items-center relative overflow-hidden gap-2 rounded-md font-medium text-white bg-gradient-to-r from-green-600 to-[#0b6b3a] hover:from-green-700 hover:to-green-800 hover:shadow-md active:shadow-sm focus-visible:outline-green-600 " +
+      "flex justify-start items-center relative overflow-hidden gap-2 rounded-md font-medium text-white bg-[#16A34A] hover:bg-[#15803d] active:bg-[#166534] hover:shadow-md active:shadow-sm focus-visible:outline-[#16A34A] " +
       commonInteraction,
     style: {
       boxShadow:
@@ -57,7 +57,7 @@ const variantStyles: Record<
   },
   "solid-green": {
     base:
-      "flex justify-start items-center relative gap-2 rounded-md font-medium text-white bg-green-600 hover:bg-green-700 active:bg-green-800 focus-visible:outline-green-600 " +
+      "flex justify-start items-center relative gap-2 rounded-md font-medium text-white bg-[#16A34A] hover:bg-[#15803d] active:bg-[#166534] focus-visible:outline-[#16A34A] " +
       commonInteraction,
   },
   "cta-white": {

@@ -35,7 +35,7 @@ export function CatalogueJeuxSection() {
                 </p>
               </div>
               <div className="flex justify-start items-center self-stretch relative gap-2 pt-2">
-                <p className="text-sm font-medium text-left text-green-600">
+                <p className="text-sm font-medium text-left text-[#16A34A]">
                   Découvrir
                 </p>
                 <svg
@@ -57,10 +57,8 @@ export function CatalogueJeuxSection() {
                 </svg>
               </div>
             </div>
-            <div className="flex flex-col justify-start items-start absolute left-[242.47px] top-[-3px] px-3 py-1 rounded-bl-lg bg-gradient-to-r from-green-600 to-[#0b6b3a]">
-              <p className="text-xs font-semibold text-left text-white">
-                STAR
-              </p>
+            <div className="flex flex-col justify-start items-start absolute top-0 right-0 px-3 py-1 rounded-bl-lg bg-[#16A34A]">
+              <p className="text-xs font-semibold text-left text-white">STAR</p>
             </div>
           </div>
           {/* Card 2: Quiz Football */}
@@ -81,10 +79,8 @@ export function CatalogueJeuxSection() {
                 </p>
               </div>
             </div>
-            <div className="flex flex-col justify-start items-start absolute left-[223.47px] top-[-3px] px-3 py-1 rounded-bl-lg bg-slate-600">
-              <p className="text-xs font-semibold text-left text-white">
-                BIENTÔT
-              </p>
+            <div className="flex flex-col justify-start items-start absolute top-0 right-0 px-3 py-1 rounded-bl-lg bg-slate-600">
+              <p className="text-xs font-semibold text-left text-white">BIENTÔT</p>
             </div>
           </div>
           {/* Card 3: Tombola digitale */}

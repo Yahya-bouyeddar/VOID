@@ -9,30 +9,26 @@ const ChevronRightIcon = () => (
 export function Header() {
   return (
     <div
-      className="flex flex-col justify-start items-start w-[1440px] absolute left-0 top-0 px-20 bg-white/95 backdrop-blur-md"
+      className="flex flex-col justify-start items-start w-full fixed top-0 left-0 z-10 px-4 sm:px-8 lg:px-20 bg-white/95 backdrop-blur-md"
       style={{ boxShadow: '0px 1px 2px 0 rgba(0,0,0,0.05)' }}
     >
       <div className="flex justify-between items-center self-stretch p-4">
-        <div className="flex flex-row-reverse justify-start items-center relative gap-3">
-          <div className="w-[174.77px] h-7 relative">
-            <p className="w-[115.9px] h-7 absolute left-0 top-0 text-xl font-bold text-left">
-              <span className="w-[115.9px] h-7 text-xl font-bold text-left text-[#b01219]">You</span>
-              <span className="w-[115.9px] h-7 text-xl font-bold text-left text-slate-800">can</span>
-              <span className="w-[115.9px] h-7 text-xl font-bold text-left text-[#0b6b3a]">win</span>
+        <div className="flex flex-row-reverse justify-start items-center gap-3">
+          <div className="flex items-center gap-2">
+            <p className="text-xl font-bold text-left">
+              <span className="text-[#b01219]">You</span>
+              <span className="text-slate-800">can</span>
+              <span className="text-[#16A34A]">win</span>
             </p>
-            <div className="flex flex-col justify-start items-start absolute left-[115.52px] top-2 pl-2">
-              <div className="flex flex-col justify-start items-start relative px-2 py-0.5 rounded-full bg-green-100">
-                <p className="text-[10px] font-semibold text-left text-[#0b6b3a]">
-                  GAMES
-                </p>
-              </div>
+            <div className="flex items-center px-2 py-0.5 rounded-full bg-[#16A34A]/10">
+              <p className="text-[10px] font-semibold text-left text-[#16A34A]">GAMES</p>
             </div>
           </div>
           <div className="flex flex-col justify-start items-start">
             <div
               className="flex justify-center items-center w-10 h-10 relative overflow-hidden rounded-md"
               style={{
-                background: 'linear-gradient(to bottom right, #16a34a, #0b6b3a)',
+                background: 'linear-gradient(to bottom right, #16A34A, #16A34A)',
                 boxShadow: '0px 4px 6px -1px rgba(0,0,0,0.1), 0px 2px 4px -2px rgba(0,0,0,0.1)',
               }}
             >

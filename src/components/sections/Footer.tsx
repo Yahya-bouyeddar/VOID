@@ -7,7 +7,7 @@ export function Footer() {
             <div className="flex justify-start items-center gap-2">
               <div
                 className="flex justify-center items-center w-8 h-8 relative rounded-md"
-                style={{ background: 'linear-gradient(to bottom right, #16a34a, #0b6b3a)' }}
+                style={{ background: 'linear-gradient(to bottom right, #16A34A, #16A34A)' }}
               >
                 <svg
                   width="16"
@@ -199,7 +199,7 @@ export function Footer() {
                 <p className="text-sm text-left text-slate-600">Un service de</p>
               </div>
               <div className="flex flex-col justify-start items-start relative">
-                <p className="text-sm font-semibold text-left text-[#0b6b3a]">Agency.Africa</p>
+                <p className="text-sm font-semibold text-left text-[#16A34A]">Agency.Africa</p>
               </div>
               <div className="flex flex-col justify-start items-start relative">
                 <p className="text-sm text-left text-slate-600">—</p>
@@ -210,7 +210,7 @@ export function Footer() {
             </div>
           </div>
           <div className="flex justify-center items-start self-stretch">
-            <div className="flex justify-start items-center self-stretch relative gap-2 px-[17px] py-[9px] rounded bg-green-50 border border-green-200">
+            <div className="flex justify-start items-center self-stretch relative gap-2 px-[17px] py-[9px] rounded bg-[#16A34A]/10 border border-[#16A34A]/30">
               <svg
                 width="20"
                 height="20"
@@ -229,7 +229,7 @@ export function Footer() {
                 />
               </svg>
               <div className="flex flex-col justify-start items-start relative">
-                <p className="text-sm font-medium text-left text-[#0b6b3a]">
+                <p className="text-sm font-medium text-left text-[#16A34A]">
                   Site conforme CNDP Maroc
                 </p>
               </div>

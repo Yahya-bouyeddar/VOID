@@ -8,12 +8,12 @@ const CalendarIcon = () => (
 
 export function TerrainDeJeuSection() {
   return (
-    <div className="flex flex-col justify-start items-start self-stretch px-24 py-[81px] bg-gradient-to-b from-white to-neutral-100 border border-black/10">
-      <div className="flex justify-center items-center self-stretch relative gap-16">
-        <div className="flex flex-col justify-start items-start w-[592px] px-[72px]">
+    <div className="flex flex-col justify-start items-start self-stretch px-4 sm:px-8 lg:px-24 py-12 sm:py-[81px] bg-gradient-to-b from-white to-neutral-100 border border-black/10">
+      <div className="flex flex-wrap justify-center items-center self-stretch gap-16">
+        <div className="flex flex-col justify-start items-start flex-1 min-w-0 max-w-[592px] px-4 sm:px-[72px]">
           <div className="flex flex-col justify-start items-start self-stretch relative">
             <img
-              className="w-[447.98px] h-[597.23px] relative overflow-hidden rounded object-cover"
+              className="w-full max-w-[447.98px] h-auto max-h-[597px] overflow-hidden rounded object-cover"
               style={{
                 boxShadow:
                   "0px 20px 25px -5px rgba(0,0,0,0.1), 0px 8px 10px -6px rgba(0,0,0,0.1)",
@@ -21,63 +21,28 @@ export function TerrainDeJeuSection() {
               src="/fans-football-smartphones.png"
               alt=""
             />
-            <div className="w-[448px] h-[597.23px] absolute left-0 top-0 overflow-hidden rounded bg-white/0" />
           </div>
         </div>
-        <div className="w-[592px] h-[561px] relative">
-          <div className="flex justify-start items-center absolute left-0 top-0 gap-2 px-3 py-1 rounded-full bg-green-100">
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 16 16"
-              fill="none"
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-4 h-4 relative"
-              preserveAspectRatio="none"
-            >
-              <path
-                d="M6 8L7.33333 9.33333L10 6.66667M14 8C14 8.78793 13.8448 9.56815 13.5433 10.2961C13.2417 11.0241 12.7998 11.6855 12.2426 12.2426C11.6855 12.7998 11.0241 13.2417 10.2961 13.5433C9.56815 13.8448 8.78793 14 8 14C7.21207 14 6.43185 13.8448 5.7039 13.5433C4.97595 13.2417 4.31451 12.7998 3.75736 12.2426C3.20021 11.6855 2.75825 11.0241 2.45672 10.2961C2.15519 9.56815 2 8.78793 2 8C2 6.4087 2.63214 4.88258 3.75736 3.75736C4.88258 2.63214 6.4087 2 8 2C9.5913 2 11.1174 2.63214 12.2426 3.75736C13.3679 4.88258 14 6.4087 14 8Z"
-                stroke="#0B6B3A"
-                strokeWidth="1.33333"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
+        <div className="flex flex-col gap-4 flex-1 min-w-0 max-w-[592px]">
+          <div className="flex justify-start items-center gap-2 px-3 py-1 rounded-full bg-[#16A34A]/10">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" preserveAspectRatio="none">
+              <path d="M6 8L7.33333 9.33333L10 6.66667M14 8C14 8.78793 13.8448 9.56815 13.5433 10.2961C13.2417 11.0241 12.7998 11.6855 12.2426 12.2426C11.6855 12.7998 11.0241 13.2417 10.2961 13.5433C9.56815 13.8448 8.78793 14 8 14C7.21207 14 6.43185 13.8448 5.7039 13.5433C4.97595 13.2417 4.31451 12.7998 3.75736 12.2426C3.20021 11.6855 2.75825 11.0241 2.45672 10.2961C2.15519 9.56815 2 8.78793 2 8C2 6.4087 2.63214 4.88258 3.75736 3.75736C4.88258 2.63214 6.4087 2 8 2C9.5913 2 11.1174 2.63214 12.2426 3.75736C13.3679 4.88258 14 6.4087 14 8Z" stroke="#16A34A" strokeWidth="1.33333" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
-            <p className="text-sm font-medium text-left text-[#0b6b3a]">
-              Solution complète
-            </p>
+            <p className="text-sm font-medium text-left text-[#16A34A]">Solution complète</p>
           </div>
-          <div className="flex flex-col justify-start items-start w-[592px] absolute left-0 top-[45px]">
-            <p className="text-4xl font-bold text-left text-slate-900">
-              <span className="text-4xl font-bold text-left text-slate-900">
-                Le terrain de jeu digital de votre
-              </span>
-              <br />
-              <span className="text-4xl font-bold text-left text-slate-900">
-                marque
-              </span>
-            </p>
-          </div>
-          <div className="flex flex-col justify-start items-start w-[592px] absolute left-0 top-[141px]">
-            <p className="text-lg text-left text-slate-600">
-              <span className="text-lg text-left text-slate-600">
-                YouCanWin transforme vos produits en expériences interactives.
-              </span>
-              <br />
-              <span className="text-lg text-left text-slate-600">
-                Chaque achat devient une opportunité d'engagement avec vos
-              </span>
-              <br />
-              <span className="text-lg text-left text-slate-600">
-                consommateurs.
-              </span>
-            </p>
-          </div>
-          <div className="flex flex-col justify-start items-start w-[592px] absolute left-0 top-[257px] gap-4">
+          <p className="text-4xl font-bold text-left text-slate-900">
+            <span className="text-4xl font-bold text-left text-slate-900">Le terrain de jeu digital de votre</span>
+            <br />
+            <span className="text-4xl font-bold text-left text-slate-900">marque</span>
+          </p>
+          <p className="text-lg text-left text-slate-600">
+            YouCanWin transforme vos produits en expériences interactives. Chaque achat devient une opportunité d'engagement avec vos consommateurs.
+          </p>
+          <div className="flex flex-col gap-4">
             {/* Activation instantanée */}
             <div className="flex justify-start items-start self-stretch gap-4">
               <div className="flex flex-col justify-start items-start self-stretch">
-                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-green-50">
+                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-[#16A34A]/10 shrink-0">
                   <svg
                     width="20"
                     height="20"
@@ -113,7 +78,7 @@ export function TerrainDeJeuSection() {
             {/* Collection digitale */}
             <div className="flex justify-start items-start self-stretch gap-4">
               <div className="flex flex-col justify-start items-start self-stretch">
-                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-green-50">
+                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-[#16A34A]/10 shrink-0">
                   <svg
                     width="20"
                     height="20"
@@ -149,7 +114,7 @@ export function TerrainDeJeuSection() {
             {/* Récompenses exclusives */}
             <div className="flex justify-start items-start self-stretch gap-4">
               <div className="flex flex-col justify-start items-start self-stretch">
-                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-green-50">
+                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-[#16A34A]/10 shrink-0">
                   <svg
                     width="20"
                     height="20"
@@ -185,7 +150,7 @@ export function TerrainDeJeuSection() {
             {/* Analytics avancés */}
             <div className="flex justify-start items-start self-stretch gap-4">
               <div className="flex flex-col justify-start items-start self-stretch">
-                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-green-50">
+                <div className="flex justify-center items-center w-10 h-10 relative rounded bg-[#16A34A]/10 shrink-0">
                   <svg
                     width="20"
                     height="20"
@@ -219,11 +184,9 @@ export function TerrainDeJeuSection() {
               </div>
             </div>
           </div>
-          <div className="flex flex-col justify-start items-start w-[592px] absolute left-0 top-[513px]">
-            <Button variant="danger" icon={<CalendarIcon />} iconPosition="right">
+          <Button variant="danger" icon={<CalendarIcon />} iconPosition="right">
               Planifier une démo
-            </Button>
-          </div>
+          </Button>
         </div>
       </div>
     </div>

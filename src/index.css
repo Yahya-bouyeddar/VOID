@@ -1,0 +1,58 @@
+@import "../youcanwin-tokens.css";
+@import "tailwindcss";
+
+@theme {
+  /* Use token font as default sans */
+  --font-family-sans: var(--font-family-base);
+  /* Semantic / custom color names (do not redefine built-in green/slate/red) */
+  --color-brand-50: var(--color-green-50);
+  --color-brand-100: var(--color-green-100);
+  --color-brand-200: var(--color-green-200);
+  --color-brand-600: var(--color-green-600);
+  --color-brand-700: var(--color-green-700);
+  --color-brand-800: var(--color-green-700);
+  --color-accent-50: var(--color-red-50);
+  --color-accent-100: var(--color-red-100);
+  --color-accent-200: var(--color-red-200);
+  --color-accent-600: var(--color-red-600);
+  --color-accent-700: var(--color-red-700);
+  --color-text-primary: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-700);
+  --color-text-muted: var(--color-slate-500);
+  --color-text-brand: var(--color-green-600);
+  --color-text-accent: var(--color-red-600);
+  --color-text-on-dark: var(--color-white);
+  --color-bg-page: var(--color-slate-50);
+  --color-bg-surface: var(--color-white);
+  --color-border-default: var(--color-slate-200);
+  --color-border-brand: var(--color-green-200);
+  --color-border-accent: var(--color-red-200);
+  --color-gray-social: var(--color-gray-social);
+  /* Border radius from tokens */
+  --radius-xs: var(--radius-xs);
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-2xl: var(--radius-2xl);
+  --radius-full: var(--radius-full);
+  /* Shadows from tokens */
+  --shadow-xs: var(--shadow-xs);
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-btn-brand: var(--shadow-btn-brand);
+  --shadow-header: var(--shadow-header);
+  --shadow-card: var(--shadow-card);
+  /* Background images (gradients) */
+  --background-image-gradient-brand: var(--gradient-brand);
+  --background-image-gradient-accent: var(--gradient-accent);
+  --background-image-gradient-section-light: var(--gradient-section-light);
+  --background-image-gradient-section-h: var(--gradient-section-h);
+  --background-image-gradient-card-image: var(--gradient-card-image);
+  --background-image-gradient-app-header: var(--gradient-app-header);
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
